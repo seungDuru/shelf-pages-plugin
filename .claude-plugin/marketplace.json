@@ -1,0 +1,15 @@
+{
+  "name": "shelf-pages",
+  "owner": { "name": "seungDuru" },
+  "metadata": {
+    "description": "shelf-pages: 가족·교회·팀이 함께 보는 HTML·마크다운 문서 공간의 Claude Code 플러그인"
+  },
+  "plugins": [
+    {
+      "name": "shelf",
+      "source": "./plugins/shelf",
+      "description": "shelf에 페이지를 올리고 찾고 고치는 MCP 연결과 스킬(shelf, shelf-import)",
+      "version": "0.1.0"
+    }
+  ]
+}
